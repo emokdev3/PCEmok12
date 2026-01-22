@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMOK PC PALACE - Premium Electronics Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Sticky Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Join our VIP Tech Community for daily deals!</p>
+        <button class="join-group-btn" onclick="joinWhatsAppGroup()">
+            <i class="fab fa-whatsapp"></i> Join Group
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>EMOK PC PALACE</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#pre-order">Pre-Order</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">🎮 Tech Paradise Awaits</div>
+            <h1 class="hero-title">Premium Electronics at Your Fingertips</h1>
+            <p class="hero-subtitle">Laptops • Smartphones • Accessories • Expert Service</p>
+            <div class="hero-buttons">
+                <button class="hero-cta primary" onclick="joinWhatsAppGroup()">
+                    <i class="fab fa-whatsapp"></i> Chat Now on WhatsApp
+                </button>
+                <button class="hero-cta secondary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                    <i class="fas fa-shopping-bag"></i> Browse Products
+                </button>
+            </div>
+            <p class="hero-footer">✓ 100% Authentic • ✓ Best Prices • ✓ Fast Delivery</p>
+        </div>
+    </section>
+
+    <!-- In-Stock Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Available Now</h2>
+            <p class="section-subtitle">Ready for pickup or immediate delivery</p>
+            
+            <div class="product-grid">
+                <!-- Laptop 1 -->
+                <div class="product-card" onclick="showProductDetails('gaming-laptop')" style="cursor: pointer;">
+                    <div class="badge in-stock">In-Shop / Ready for Pickup</div>
+                    <div class="product-image">
+                        <img src="images/corem.jpg" alt="HP Folio 1020 G1">
+                    </div>
+                    <h3 class="product-name">HP Folio 1020 G1</h3>
+                    <p class="product-description">Ultra slim laptop with Core m 5th generation processor</p>
+                    <div class="product-price">₵3,050</div>
+                    <button class="chat-buy-btn" onclick="event.stopPropagation(); inquireProduct('HP Folio 1020 G1')">
+                        <i class="fab fa-whatsapp"></i> Chat to Buy
+                    </button>
+                </div>
+
+                <!-- Laptop 2 -->
+                <div class="product-card" onclick="showProductDetails('business-ultrabook')" style="cursor: pointer;">
+                    <div class="badge in-stock">In-Shop / Ready for Pickup</div>
+                    <div class="product-image">
+                        <img src="images/probook.jpg" alt="HP ProBook x360 11 G3">
+                    </div>
+                    <h3 class="product-name">HP ProBook x360 11 G3</h3>
+                    <p class="product-description">Convertible touchscreen laptop with Intel Quadcore Silver 7th generation</p>
+                    <div class="product-price">₵2,750</div>
+                    <button class="chat-buy-btn" onclick="event.stopPropagation(); inquireProduct('HP ProBook x360 11 G3')">
+                        <i class="fab fa-whatsapp"></i> Chat to Buy
+                    </button>
+                </div>
+
+                <!-- Laptop 3 -->
+                <div class="product-card" onclick="showProductDetails('flagship-smartphone')" style="cursor: pointer;">
+                    <div class="badge in-stock">In-Shop / Ready for Pickup</div>
+                    <div class="product-image">
+                        <img src="images/5pro.jpg" alt="HP EliteBook 745 G6">
+                    </div>
+                    <h3 class="product-name">HP EliteBook 745 G6</h3>
+                    <p class="product-description">Professional laptop with Ryzen 5 Pro 8th generation and AMD Radeon Vega graphics</p>
+                    <div class="product-price">₵4,550</div>
+                    <button class="chat-buy-btn" onclick="event.stopPropagation(); inquireProduct('HP EliteBook 745 G6')">
+                        <i class="fab fa-whatsapp"></i> Chat to Buy
+                    </button>
+                </div>
+
+                <!-- Laptop 4 -->
+                <div class="product-card" onclick="showProductDetails('budget-smartphone')" style="cursor: pointer;">
+                    <div class="badge in-stock">In-Shop / Ready for Pickup</div>
+                    <div class="product-image">
+                        <img src="images/g6.jpg" alt="HP EliteBook 840 G6">
+                    </div>
+                    <h3 class="product-name">HP EliteBook 840 G6</h3>
+                    <p class="product-description">High-performance laptop with Intel Core i7 8th generation and turbo boost technology</p>
+                    <div class="product-price">₵4,250</div>
+                    <button class="chat-buy-btn" onclick="event.stopPropagation(); inquireProduct('HP EliteBook 840 G6')">
+                        <i class="fab fa-whatsapp"></i> Chat to Buy
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre-Order Section -->
+    <section id="pre-order" class="pre-order-section">
+        <div class="container">
+            <h2 class="section-title">Accessories Pre-Order</h2>
+            <p class="section-subtitle">Delivered to your door in 5 days</p>
+            
+            <div class="pre-order-grid">
+                <!-- Accessory 1 -->
+                <div class="pre-order-card" onclick="showProductDetails('wireless-headphones')" style="cursor: pointer;">
+                    <div class="badge pre-order">Pre-order: 5-Day Delivery</div>
+                    <div class="countdown-icon">
+                        <i class="fas fa-clock"></i>
+                        <span>5 Days</span>
+                    </div>
+                    <div class="product-image">
+                        <img src="images/Double stand.jpg" alt="">
+                    </div>
+                    <h3 class="product-name">Laptop Stand</h3>
+                   
+                    <p class="product-description">Premium sound quality with noise cancellation</p>
+                    <div class="product-price">65cedis</div>
+                    <div class="delivery-badge">
+                        <i class="fas fa-truck"></i>
+                        <span>Delivered to Your Door</span>
+                    </div>
+                    <button class="chat-buy-btn pre-order-btn" onclick="event.stopPropagation(); inquireProduct('Wireless Headphones')">
+                        <i class="fab fa-whatsapp"></i> Claim This Item
+                    </button>
+                </div>
+
+                <!-- Accessory 2 -->
+                <div class="pre-order-card" onclick="showProductDetails('mechanical-keyboard')" style="cursor: pointer;">
+                    <div class="badge pre-order">Pre-order: 5-Day Delivery</div>
+                    <div class="countdown-icon">
+                        <i class="fas fa-clock"></i>
+                        <span>5 Days</span>
+                    </div>
+                    <div class="product-image">
+                        <img src="images/Wireless mouse.jpg" alt="">
+                    </div>
+                    <h3 class="product-name">wireless Mouse</h3>
+                    <p class="product-description">High DPI sensor for Office and school work</p>
+                    <div class="product-price">55 cedis</div>
+                    <div class="delivery-badge">
+                        <i class="fas fa-truck"></i>
+                        <span>Delivered to Your Door</span>
+                    </div>
+                    <button class="chat-buy-btn pre-order-btn" onclick="event.stopPropagation(); inquireProduct('Mechanical Keyboard')">
+                        <i class="fab fa-whatsapp"></i> Claim This Item
+                    </button>
+                </div>
+
+                <!-- Accessory 3 -->
+                <div class="pre-order-card" onclick="showProductDetails('gaming-mouse')" style="cursor: pointer;">
+                    <div class="badge pre-order">Pre-order: 5-Day Delivery</div>
+                    <div class="countdown-icon">
+                        <i class="fas fa-clock"></i>
+                        <span>5 Days</span>
+                    </div>
+                    <div class="product-image">
+                        <img src="images/gaming mouse.jpg" alt="Gaming Mouse">
+                    </div>
+                    <h3 class="product-name">Gaming Mouse</h3>
+                    <p class="product-description">High DPI sensor for precision gaming</p>
+                    <div class="product-price">45Cedis</div>
+                    <div class="delivery-badge">
+                        <i class="fas fa-truck"></i>
+                        <span>Delivered to Your Door</span>
+                    </div>
+                    <button class="chat-buy-btn pre-order-btn" onclick="event.stopPropagation(); inquireProduct('Gaming Mouse')">
+                        <i class="fab fa-whatsapp"></i> Claim This Item
+                    </button>
+                </div>
+
+                <!-- Accessory 4 -->
+                <div class="pre-order-card" onclick="showProductDetails('usb-c-hub')" style="cursor: pointer;">
+                    <div class="badge pre-order">Pre-order: 5-Day Delivery</div>
+                    <div class="countdown-icon">
+                        <i class="fas fa-clock"></i>
+                        <span>5 Days</span>
+                    </div>
+                    <div class="product-image">
+                        <img src="images/portable mifi.jpg" alt="USB-C Hub / Portable MiFi">
+                    </div>
+                    <h3 class="product-name">Portable MiFi</h3>
+                    <p class="product-description">Multi-port adapter for all your devices</p>
+                    <div class="product-price">305 cedis</div>
+                    <div class="delivery-badge">
+                        <i class="fas fa-truck"></i>
+                        <span>Delivered to Your Door</span>
+                    </div>
+                    <button class="chat-buy-btn pre-order-btn" onclick="event.stopPropagation(); inquireProduct('USB-C Hub')">
+                        <i class="fab fa-whatsapp"></i> Claim This Item
+                    </button>
+                </div>
+
+                <!-- Accessory 5 -->
+                <div class="pre-order-card" onclick="showProductDetails('keyboard-mouse')" style="cursor: pointer;">
+                    <div class="badge pre-order">Pre-order: 5-Day Delivery</div>
+                    <div class="countdown-icon">
+                        <i class="fas fa-clock"></i>
+                        <span>5 Days</span>
+                    </div>
+                    <div class="product-image">
+                       <img src="images/keyb.jpg" alt="">
+                    </div>
+                    <h3 class="product-name">Keyboard and mouse</h3>
+                    <p class="product-description"></p>
+                    <div class="product-price">250 cedis</div>
+                    <div class="delivery-badge">
+                        <i class="fas fa-truck"></i>
+                        <span>Delivered to Your Door</span>
+                    </div>
+                    <button class="chat-buy-btn pre-order-btn" onclick="event.stopPropagation(); inquireProduct('Laptop Stand')">
+                        <i class="fab fa-whatsapp"></i> Claim This Item
+                    </button>
+                </div>
+
+                <!-- Accessory 6 -->
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/CTA Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Have Questions?</h2>
+            <p class="section-subtitle">Get in touch with our team via WhatsApp</p>
+            <button class="hero-cta large" onclick="joinWhatsAppGroup()">
+                <i class="fab fa-whatsapp"></i> Start a Conversation
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 EMOK PC PALACE. All rights reserved. 0501950980</p>
+            <p>Premium Electronics • Expert Service • Trusted Quality</p>
+        </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <div class="modal-badge" id="modalBadge"></div>
+                    <div class="modal-countdown" id="modalCountdown"></div>
+                    <div class="modal-product-image" id="modalProductImage">
+                        <img id="modalProductImg" src="" alt="">
+                    </div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalProductName" class="modal-product-name"></h2>
+                    <div class="modal-price" id="modalPrice"></div>
+                    <div class="modal-description" id="modalDescription"></div>
+                    <div class="modal-features" id="modalFeatures"></div>
+                    <div class="modal-delivery-info" id="modalDeliveryInfo"></div>
+                    <div class="modal-actions">
+                        <button class="modal-chat-btn" id="modalChatBtn">
+                            <i class="fab fa-whatsapp"></i> <span id="modalButtonText">Chat to Buy</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
